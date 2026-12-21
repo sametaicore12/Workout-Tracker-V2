@@ -1,0 +1,8 @@
+workouts.csv
+workouts.csv.tmp
+README.txt
+.env
+.streamlit/secrets.toml
+*.zip
+venv_py312/
+__pycache__/
